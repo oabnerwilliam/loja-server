@@ -32,6 +32,10 @@ public class ProdutoService {
         return p;
     }
 
+    public Produto salvarProduto(Produto p) {
+        return repository.save(p);
+    }
+
     public List<ProdutoDTO> listarTodos() {
         return repository.findAll()
                          .stream()
